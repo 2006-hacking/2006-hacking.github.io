@@ -939,3 +939,20 @@ footer {
   gap: 1.5rem;
 }
 @media (max-width: 900px) { .projects-grid { grid-template-columns: 1fr; } }
+
+/* ===== FILTRES, MOBILE, ACCESSIBILITÉ ===== */
+.filters { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2rem; }
+.filter { font: 0.72rem var(--font-mono); padding: 0.5rem 1rem; border-radius: 100px; border: 1px solid var(--bg-card-border); background: var(--bg-card); color: var(--text-mid); cursor: pointer; }
+.filter[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.project-card[hidden] { display: none; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+section[id], footer[id] { scroll-margin-top: 90px; }
+@media (max-width: 900px) {
+  .nav-inner { flex-wrap: wrap; height: auto; padding: 0.7rem 0; gap: 0.4rem; }
+  .nav-links { display: flex; width: 100%; overflow-x: auto; white-space: nowrap; }
+  nav { background: rgba(8, 12, 20, 0.92); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
