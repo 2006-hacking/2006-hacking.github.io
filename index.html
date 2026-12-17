@@ -37,7 +37,7 @@
         </ul>
         <div class="nav-status">
           <span class="status-dot"></span>
-          <span>Dispo. Sept. 2026</span>
+          <span>Dispo. Sept. 2027</span>
         </div>
       </div>
     </nav>
@@ -59,9 +59,10 @@
           <span class="hero-name-last reveal-up" style="--d: 150ms">Dieng</span>
         </h1>
         <p class="hero-sub reveal-up" style="--d: 300ms">
-          Étudiant BTS CIEL·IR · Futur Ingénieur Cybersécurité · En alternance dès Sept. 2026
+          Étudiant BTS CIEL·IR · Futur Ingénieur Cybersécurité · En alternance dès Sept. 2027
         </p>
         <div class="hero-badges reveal-up" style="--d: 450ms">
+          <span class="pill">Cisco</span>
           <span class="pill">Kali Linux</span>
           <span class="pill">LMDE</span>
           <span class="pill">Active Directory</span>
@@ -128,8 +129,8 @@
                 <span class="stat-label">Postes audités</span>
               </div>
               <div class="stat-item">
-                <span class="stat-val">3</span>
-                <span class="stat-label">Projets embarqués</span>
+                <span class="stat-val">4</span>
+                <span class="stat-label">Projets BTS</span>
               </div>
               <div class="stat-item">
                 <span class="stat-val">Bac+2</span>
@@ -151,7 +152,7 @@
               <div class="t-line t-out">📍 Saint-Memmie (51) · Bar-le-Duc</div>
               <div class="t-line t-out">🎓 BTS CIEL·IR · ex-Licence Informatique</div>
               <div class="t-line t-out">🎯 Cible : École Ingé Cybersécurité (alternance)</div>
-              <div class="t-line t-out">📆 Disponible : <span class="t-green-text">Septembre 2026</span></div>
+              <div class="t-line t-out">📆 Disponible : <span class="t-green-text">Septembre 2027</span></div>
               <div class="t-line"><span class="t-prompt">$</span> uname -a</div>
               <div class="t-line t-out">LMDE 6 / Kali Linux rolling · x86_64</div>
               <div class="t-line"><span class="t-prompt">$</span> cat skills.txt | grep -i "TOP"</div>
@@ -206,6 +207,9 @@
               <span class="stag">IPv4 / TCP/IP</span>
               <span class="stag">VLAN</span>
               <span class="stag">DNS / DHCP</span>
+              <span class="stag stag--hot">ACL</span>
+              <span class="stag stag--hot">Routage inter-VLAN</span>
+              <span class="stag stag--hot">Cisco CLI</span>
               <span class="stag">OCS Inventory</span>
             </div>
             <div class="skill-bar-group">
@@ -230,7 +234,7 @@
               <span class="stag">MariaDB</span>
             </div>
             <div class="skill-bar-group">
-              <div class="skill-bar-item"><span>SCCM / MCM</span><div class="bar"><div class="bar-fill" style="--w: 70%"></div></div></div>
+              <div class="skill-bar-item"><span>SCCM / MECM</span><div class="bar"><div class="bar-fill" style="--w: 70%"></div></div></div>
               <div class="skill-bar-item"><span>ITSM / Helpdesk</span><div class="bar"><div class="bar-fill" style="--w: 75%"></div></div></div>
             </div>
           </div>
@@ -249,6 +253,11 @@
               <span class="stag">PHP 8</span>
               <span class="stag">HTML / CSS</span>
               <span class="stag">MySQL / PDO</span>
+              <span class="stag stag--hot">POO C++</span>
+              <span class="stag stag--hot">Multithreading</span>
+              <span class="stag stag--hot">Sockets TCP</span>
+              <span class="stag stag--hot">API REST</span>
+              <span class="stag stag--hot">GTKmm</span>
             </div>
             <div class="skill-bar-group">
               <div class="skill-bar-item"><span>Python / Bash</span><div class="bar"><div class="bar-fill" style="--w: 80%"></div></div></div>
@@ -267,17 +276,66 @@
           <span>Réalisations</span>
         </div>
         <h2 class="section-title">Projets Techniques</h2>
+        <div class="filters" aria-label="Filtrer les projets"><button type="button" class="filter" data-f="" aria-pressed="true">Tous</button><button type="button" class="filter" data-f="reseau" aria-pressed="false">Réseau</button><button type="button" class="filter" data-f="dev" aria-pressed="false">Développement</button><button type="button" class="filter" data-f="embarque" aria-pressed="false">Embarqué</button></div>
         <div class="projects-grid">
 
+          <div class="project-card" data-cat="reseau">
+            <div class="project-meta">
+              <span class="project-tag">Réseau · Sécurité</span>
+              <span class="project-year">BTS 2e année</span>
+            </div>
+            <h3 class="project-name">Infrastructure réseau sécurisée</h3>
+            <p class="project-desc">Pour une entreprise industrielle fictive : séparer la bureautique de la production et limiter les flux au nécessaire. <strong>Projet réalisé entièrement par mes soins.</strong></p>
+            <ul class="project-list">
+              <li><span class="skill-dot"></span>Schémas physique et logique, plan d’adressage, six VLAN</li>
+              <li><span class="skill-dot"></span>Trunks 802.1Q, routage inter-VLAN et DHCP</li>
+              <li><span class="skill-dot"></span>Matrice de flux, ACL, accès d’administration sécurisés</li>
+              <li><span class="skill-dot"></span>Tests, diagnostic et compte rendu technique</li>
+            </ul>
+            <div class="project-stack"><code>Cisco ISR1101</code><code>CBS350</code><code>Catalyst 1200</code><code>CLI</code></div>
+          </div>
+
+          <div class="project-card" data-cat="dev embarque">
+            <div class="project-meta">
+              <span class="project-tag">IoT · Équipe de 3</span>
+              <span class="project-year">BTS 2e année</span>
+            </div>
+            <h3 class="project-name">Casiers connectés</h3>
+            <p class="project-desc">Ouverture de casiers par badge RFID avec supervision web (ESP32, passerelle Raspberry Pi, serveur). <strong>Ma partie : données, API et sécurité.</strong></p>
+            <ul class="project-list">
+              <li><span class="skill-dot"></span>Conception et mise en place de la base de données (Merise)</li>
+              <li><span class="skill-dot"></span>API REST : badges, droits d’accès, historique</li>
+              <li><span class="skill-dot"></span>Requêtes préparées, mots de passe hachés, moindre privilège</li>
+              <li><span class="skill-dot"></span>HTTPS et validation des données reçues</li>
+            </ul>
+            <div class="project-stack"><code>MariaDB</code><code>PHP 8</code><code>Apache2</code><code>API REST</code></div>
+          </div>
+
+          <div class="project-card" data-cat="dev reseau">
+            <div class="project-meta">
+              <span class="project-tag">Développement C++</span>
+              <span class="project-year">BTS 2e année</span>
+            </div>
+            <h3 class="project-name">PilotBot · robot WifiBot</h3>
+            <p class="project-desc">Application Linux de pilotage à distance d’un robot en Wi-Fi. Les notions travaillées dans ce projet :</p>
+            <ul class="project-list">
+              <li><span class="skill-dot"></span>Programmation orientée objet : classes, composition, héritage</li>
+              <li><span class="skill-dot"></span>Thread d’émission des commandes toutes les 200 ms</li>
+              <li><span class="skill-dot"></span>Socket TCP et trame de commande construite bit par bit</li>
+              <li><span class="skill-dot"></span>Interface GTKmm, UML/SysML et démarche de tests</li>
+            </ul>
+            <div class="project-stack"><code>C++11</code><code>GTKmm 3.0</code><code>Sockets TCP</code><code>Debian</code><code>Makefile</code></div>
+          </div>
+
           <!-- CARD 1 : Stage DSI CHHM -->
-          <div class="project-card project-card--featured">
+          <div class="project-card project-card--featured" data-cat="reseau">
             <div class="project-meta">
               <span class="project-tag project-tag--live">Stage DSI · CHHM</span>
               <span class="project-year">2026</span>
             </div>
             <h3 class="project-name">Infrastructure DSI — Centre Hospitalier</h3>
             <p class="project-desc">
-              Intégré à la DSI du <strong>Centre Hospitalier Haute-Marne</strong>, j'ai opéré sur une infrastructure de production critique en environnement <strong>Active Directory</strong> (domaine <code>ght-cge.loc</code>).
+              Intégré à la DSI du <strong>Centre Hospitalier Haute-Marne</strong>, j'ai opéré sur une infrastructure de production critique en environnement <strong>Active Directory</strong>.
             </p>
             <div class="project-missions">
               <div class="mission-item">
@@ -315,7 +373,7 @@
           </div>
 
           <!-- CARD 2 : Server Bay Monitoring -->
-          <div class="project-card project-card--featured project-card--expanded">
+          <div class="project-card project-card--featured project-card--expanded" data-cat="embarque reseau">
             <div class="project-meta">
               <span class="project-tag">IoT · Infrastructure · BTS CIEL</span>
               <span class="project-year">2025–2026</span>
@@ -356,7 +414,7 @@
           </div>
 
           <!-- CARD 3 : Embarqué DIY -->
-          <div class="project-card">
+          <div class="project-card" data-cat="embarque">
             <div class="project-meta">
               <span class="project-tag">Embarqué · DIY</span>
               <span class="project-year">2024–2026</span>
@@ -376,7 +434,7 @@
           </div>
 
           <!-- CARD 4 : Scripts & Automatisation -->
-          <div class="project-card">
+          <div class="project-card" data-cat="dev reseau">
             <div class="project-meta">
               <span class="project-tag">Scripting · Automatisation</span>
               <span class="project-year">2025–2026</span>
@@ -419,7 +477,7 @@
               <h4>Stagiaire Technicien Systèmes &amp; Réseaux — DSI</h4>
               <p class="tl-place">Centre Hospitalier Haute-Marne (CHHM) — Saint-Dizier (52)</p>
               <p>
-                Opéré sur une infrastructure de production réelle : masterisation de postes via <strong>SCCM/MECM</strong>, audit de 200+ postes fantômes sur le domaine AD <code>ght-cge.loc</code>, et interfaçage <strong>OCS Inventory ↔ Isilog IWS</strong> pour automatiser la gestion de parc.
+                Opéré sur une infrastructure de production réelle : masterisation de postes via <strong>SCCM/MECM</strong>, audit de 200+ postes fantômes dans l’Active Directory, et interfaçage <strong>OCS Inventory ↔ Isilog IWS</strong> pour automatiser la gestion de parc.
               </p>
               <div class="tl-tags">
                 <span>SCCM/MECM</span><span>Active Directory</span><span>OCS Inventory</span><span>Isilog IWS</span><span>Support N1/N2</span>
@@ -494,7 +552,7 @@
         <h2 class="footer-title">Travaillons ensemble</h2>
         <p class="footer-sub">
           Disponible pour une alternance à partir de
-          <strong>septembre 2026</strong>.<br />
+          <strong>septembre 2027</strong>.<br />
           N'hésitez pas à me contacter pour toute opportunité.
         </p>
         <div class="footer-links">
@@ -676,6 +734,18 @@
         { rootMargin: "-40% 0px -55% 0px" },
       );
       sections.forEach((s) => navIo.observe(s));
+    
+      // Filtre des projets
+      const filters = document.querySelectorAll(".filter");
+      filters.forEach((b) =>
+        b.addEventListener("click", () => {
+          filters.forEach((x) => x.setAttribute("aria-pressed", x === b));
+          document.querySelectorAll(".project-card").forEach((c) => {
+            c.hidden = b.dataset.f !== "" && !c.dataset.cat.split(" ").includes(b.dataset.f);
+            c.classList.add("visible");
+          });
+        }),
+      );
     </script>
   </body>
 </html>
